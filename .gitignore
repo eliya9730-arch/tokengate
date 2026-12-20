@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Environment variables & API keys (CRITICAL)
+.env
+.env.local
+.env.*.local
+
+# IDE & macOS files
+.idea/
+.vscode/
+.DS_Store
+
+# Local databases & logs
+*.db
+*.sqlite3
+*.log
